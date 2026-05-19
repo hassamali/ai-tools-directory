@@ -52,6 +52,10 @@ const ImageGeneratingTools = [
     url: "https://rendernet.ai/studio",
   },
   {
+    name: "Aurcue",
+    url: "https://www.aurcue.com",
+  },
+  {
     name: "AI Tubo",
     url: "https://app.aitubo.ai/create",
   },
