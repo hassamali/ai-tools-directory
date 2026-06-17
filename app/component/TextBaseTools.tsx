@@ -59,6 +59,10 @@ const textBaseTools = [
       name: "Auto Gpt",
       url: "https://auto-gpt.ai/",
     },
+    {
+      name: "Remio",
+      url: "https://remio.ai/",
+    },
   ];
 
   export default textBaseTools;
