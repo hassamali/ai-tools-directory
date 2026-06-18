@@ -1,4 +1,5 @@
 import contentWritingTools from './component/ContentWritingTools';
+import codeGeneratingTools from './component/CodeGeneratingTools';
 import Header from './component/Header'
 import ImageGeneratingTools from './component/ImageGeneratingTools'
 import textBaseTools from './component/TextBaseTools';
@@ -7,6 +8,7 @@ import ImageIcon from '@mui/icons-material/Image';
 import OndemandVideoRoundedIcon from '@mui/icons-material/OndemandVideoRounded';
 import ChatBubbleRoundedIcon from '@mui/icons-material/ChatBubbleRounded';
 import ArticleRoundedIcon from '@mui/icons-material/ArticleRounded';
+import CodeRoundedIcon from '@mui/icons-material/CodeRounded';
 
 export default function Page() {
   return (
@@ -59,6 +61,18 @@ export default function Page() {
                   <div key={index} className="m-2 target:shadow-lg">
                     <p> 
                       <a href={tool.url} target="_blank" rel="noopener noreferrer" className=" hover:font-bold">{tool.name}</a> 
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="rounded-lg p-4 shadow-lg shadow-cyan-500/50">
+              <h2 className="text-xl font-bold mb-2 text-blue-200"><CodeRoundedIcon/> AI Code Tools</h2>
+              <div className="flex flex-col">
+                {codeGeneratingTools.map((tool, index) => (
+                  <div key={index} className="m-2 target:shadow-lg">
+                    <p>
+                      <a href={tool.url} target="_blank" rel="noopener noreferrer" className=" hover:font-bold">{tool.name}</a>
                     </p>
                   </div>
                 ))}
