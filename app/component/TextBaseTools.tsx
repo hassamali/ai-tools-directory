@@ -36,6 +36,10 @@ const textBaseTools = [
       url: "https://github.com/features/copilot",
     },
     {
+      name: "Roblox GUI Maker",
+      url: "https://robloxguimaker.dev/",
+    },
+    {
       name: "OpenAI Playground",
       url: "https://platform.openai.com/playground",
     },
