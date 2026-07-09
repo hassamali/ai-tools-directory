@@ -20,6 +20,10 @@ const VideoCreatingTools = [
       url: "https://invideo.io/",
     },
     {
+      name: "ImagineClip",
+      url: "https://imagineclip.com",
+    },
+    {
       name: "VEED",
       url: "https://www.veed.io/",
     },
